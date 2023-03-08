@@ -1,4 +1,4 @@
-Welcome to the SLiM wiki: [https://github.com/maxtcurie/SLiM.wiki.git](https://github.com/maxtcurie/SLiM.wiki.git)
+Welcome to the SLiM wiki: [https://github.com/maxtcurie/SLiM/wiki](https://github.com/maxtcurie/SLiM/wiki)
 
 The Slab Like Microtearing mode (SLiM) model
 
