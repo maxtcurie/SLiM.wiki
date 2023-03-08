@@ -3,9 +3,9 @@ Welcome to the SLiM wiki: [https://github.com/maxtcurie/SLiM.wiki.git](https://g
 The Slab Like Microtearing mode (SLiM) model
 
 Now SLiM is published for Alpha testing!!! 
-[https://pypi.org/project/SLiM-phys/0.0.1/](https://pypi.org/project/SLiM-phys/0.0.1/)
+[https://pypi.org/project/SLiM-phys/](https://pypi.org/project/SLiM-phys/)
 
-To install: `pip install SLiM-phys==0.0.1`
+To install: `pip install SLiM-phys`
 
 # **Overview**
 
