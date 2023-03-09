@@ -4,6 +4,10 @@ SLiM_obj contains most of the useful tools that one will need for analysis
 
 ## Initiate
 
+
+The following script is the template for the initiate the mode_finder object. More can be found in the template page 
+
+
 ```
 from SLiM_obj import mode_finder
 
@@ -19,18 +23,53 @@ mode_finder_obj=mode_finder(profile_type, profile_name,\
 ```
 
 `profile_type=('pfile','ITERDB')`
+
 `geomfile_type=('gfile','GENE_tracor')`
-And `profile_name` is profile_name the name of the profile file, directory included.
-Similarly, `geomfile_name` is the name of the geometry file, directory included.
+
+ `profile_name` is profile_name the name of the profile file, directory included.
+
+`geomfile_name` is the name of the geometry file, directory included.
+
+`suffix` is the suffix string for the output files 
+
+`merf` is the mass of the ion in proton mass, and Dutrium is the common ion, thus `mref=2.`
+
+`Impurity_charge `is the electric charge for the impurity ions, DIII-D has carbon as an impurity, thus the default is `Impurity_charge=6.`
+
 
 ## Presetted runs
 ### std_SLiM_calc
+
+Standard SLiM calculations by taking the profile and calculating the frequency and growth rate of the each chosen rational surfaces 
+
 ```
 std_SLiM_calc(n_min=1,n_max=8,surface_num=2,\
               Run_mode=6,peak_percent=0.2,\
               manual_fit=False,\
               NN_path='./SLiM_NN/Trained_model')
 ```
+
+The toroidal mode numbers go from `n_min` to `n_max` (inclusive)
+
+And this script will take the `surface_num` amount of rational surfaces, starting from the one that is the closest to the $\omega_{*e}$ peak. 
+
+`Run_mode` range from 1 to 6
+
+* `mode1`: fast mode, take the rational surfaces and calculate the $\omega_{*e}$ at the given location, and calculate the parameter for dispersion calculations, but not conducting the dispersion calculations
+
+* `mode2`: slow mode(global), Dispersion calculation with 1 guess **with** $\omega_{*e}$ global considerations
+* `mode3`: slow mode(local), Dispersion calculation with 1 guess **without** $\omega_{*e}$ global considerations
+* `mode4`: slow mode manual(global), similar mode2, but with manual guesses input
+* `mode5`: slow slow mode(global), similar mode2, but with much more guesses
+* `mode6`: NN mode (global), 2 neural network training (stability classifier, and frequency NN) based on mode2 calculations 97% accuracy 
+
+Time take:
+* `mode1`: fast mode, 0.0001s
+* `mode2`: slow mode(global),  15s
+* `mode3`: slow mode(local), 15s
+* `mode4`: slow mode manual(global), depends
+* `mode5`: slow slow mode(global), 5min
+* `mode6`: NN mode (global) neural network, 0.05s
 
 ## Tool
 ### set_xstar(xstar)
