@@ -56,7 +56,6 @@ And this script will take the `surface_num` amount of rational surfaces, startin
 `Run_mode` range from 1 to 6
 
 * `mode1`: fast mode, take the rational surfaces and calculate the $\omega_{*e}$ at the given location, and calculate the parameter for dispersion calculations, but not conducting the dispersion calculations
-
 * `mode2`: slow mode(global), Dispersion calculation with 1 guess **with** $\omega_{*e}$ global considerations
 * `mode3`: slow mode(local), Dispersion calculation with 1 guess **without** $\omega_{*e}$ global considerations
 * `mode4`: slow mode manual(global), similar mode2, but with manual guesses input
