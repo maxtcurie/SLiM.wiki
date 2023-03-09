@@ -7,6 +7,8 @@ Now SLiM is published for Alpha testing!!!
 
 To install: `pip install SLiM-phys`
 
+To update `pip install SLiM-phys -U`
+
 # **Overview**
 
 This software provides a rapid assessment of the slab-like microtearing mode using a global linear dispersion model, which takes 50ms to calculate the growth rate and frequency of a given mode on the personal computer. Potentially uses 10^-7 of the computation resources for discharge study. For detail, one can check on the site (under construction): https://www.drmcurie.com/project-page/Research_Projects/SLiM
