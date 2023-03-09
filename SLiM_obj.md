@@ -4,9 +4,19 @@ SLiM_obj contains most of the useful tools that one will need for analysis
 
 ## Initiate
 
-`from SLiM_obj import mode_finder`
+```
+from SLiM_obj import mode_finder
 
-`mode_finder_obj=mode_finder(profile_type,profile_name,geomfile_type,geomfile_name,outputpath,inputpath,x0_min,x0_max,zeff_manual=-1,suffix='.dat',mref=2.,Impurity_charge=6.)`
+mode_finder_obj=mode_finder(profile_type, profile_name,\
+                            geomfile_type, geomfile_name,\
+                            outputpath, inputpath,\
+                            x0_min,x0_max,\
+                            zeff_manual=-1,\
+                            suffix='.dat',\
+                            mref=2.,\
+                            Impurity_charge=6.)
+
+```
 
 `profile_type=('pfile','ITERDB')`
 `geomfile_type=('gfile','GENE_tracor')`
@@ -16,7 +26,10 @@ Similarly, `geomfile_name` is the name of the geometry file, directory included.
 ## Presetted runs
 ### std_SLiM_calc
 ```
-std_SLiM_calc(n_min=1,n_max=8,surface_num=2,Run_mode=6,peak_percent=0.2,manual_fit=False,NN_path='./SLiM_NN/Trained_model')
+std_SLiM_calc(n_min=1,n_max=8,surface_num=2,\
+              Run_mode=6,peak_percent=0.2,\
+              manual_fit=False,\
+              NN_path='./SLiM_NN/Trained_model')
 ```
 
 ## Tool
@@ -34,9 +47,11 @@ Under development
 
 ### profile_fit
 ```
-ne_mid_ped, ne_ped_width, ne_height,ne_edge,\
- te_mid_ped, te_ped_width, te_height,te_edge\
-     =profile_fit(show_plot=False)
+ne_mid_ped, ne_ped_width, \
+      ne_height,ne_edge,\
+      te_mid_ped, te_ped_width,\
+      te_height,te_edge\
+          =profile_fit(show_plot=False)
 ```
 
 ### q_fit
