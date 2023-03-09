@@ -1,9 +1,8 @@
 # SLiM_obj
 
-SLiM_obj contains most of the useful tools that one will need for analysis 
+SLiM_obj all-in-one toolbox that one will need for analysis in SLiM
 
 ## Initiate
-
 
 The following script is the template for the initiate the mode_finder object. More can be found in the template page 
 
@@ -76,9 +75,13 @@ Setter for `xstar`
 `set_xstar(xstar)`
 ### find_pedestal
 `topped,midped=find_pedestal(x,p)`
+Find the location for the top of the pedestal (`topped`) and the middle of the pedestal (`midped`) by calculating the derivative of the quantity `p` in the coordinate `x`
+
 
 ### q_scale_for_alignment
 `q_scale_=q_scale_for_alignment(q_at_peak)`
+
+Calculate the `q_scale` so that the given rational surfaces will perfectly align with $\omega_{*e}$ peak. Remember to modify other scaling parameters to the desired profile using `modify_profile` if needed, and then calculate the `q_scale`. 
 
 ### inside_freq_band_check
 Under development
@@ -92,9 +95,12 @@ ne_mid_ped, ne_ped_width, \
           =profile_fit(show_plot=False)
 ```
 
+Find the profiles parameter to find `ne`, and `te` with `tanh(x)`
+
 ### q_fit
 `q_fit(q_order=5,show_plot=False)`
 
+Fit q with `q_order` th order polynomial, this can be used for GENE analytical profiles simulations. 
 
 ### modify_profile
 
@@ -106,32 +112,51 @@ modify_profile(q_scale=1.,q_shift=0.,\
                     Doppler_scale=1.,\
                     show_plot=False)
 ```
+This method modifies the profile with different scaling. 
 
 ### reset_profile
 `reset_profile()`
 
+Reset the profile to the nominal profile
 
 ### q_modify
 `q_modify(q_scale,q_shift,shat_scale=1.)`
 
+This method modifies the profile q and shat. 
 
 ### q_back_to_nominal
 `q_back_to_nominal()`
 
+Reset the profile to the nominal profile
+
 ### omega_gaussian_fit_GUI
 `omega_gaussian_fit_GUI(root,x,data,rhoref,Lref)`
+
+The GUI one can pull out for determining the `xstar` based on $\omega_{*e}$ profile
 
 ### omega_gaussian_fit
 `mean_rho,xstar=omega_gaussian_fit(manual=False,fit_type=0)`
 
+The method for determining the `xstar` based on $\omega_{*e}$ profile.
+
+In `manual mode=True`, $mu$ will the peak $\omega_{*e}$. And can set the $\sigma$. And then it will be translated into `xstar`
+
+In `manual mode=False`, Gaussian fit $\omega_{*e}$ will be conducted automatically 
+
+`fit_type=0` is the calculate based on a fit to a Gaussian function
+
+`fit_type=1` is determine the location of $\omega_{*e}(x_l)/\omega_{*e,max}=e^{-1}$. Where $x_l$ the location left of the peak, $x_r$ the location right of the peak, $\omega_{*e,max}$ is the maximum value of the electron diamagnetic frequency $\omega_{*e}$. Then the `xstar=x_r-x_l` with proper normalization. 
 
 ### ome_peak_range
 `x_peak,x_min,x_max=ome_peak_range(peak_percent=0.01)`
 
+This method calculate the location of $\omega_{*e}$ peak `x_peak` and and bounardy `x_min,x_max` where $omega_{*e}(x_boundary)/omega_{*e,max}=1-peak_percent$
 
 
 ### Rational_surface
 `x_list, m_list=Rational_surface(n0)`
+
+Get the rational surfaces list locations `x_list`, and poloidal mode number `m_list` within `x_min,x_max` (see ome_peak_range) for the given toroidal mode number `n0`. 
 
 ### Rational_surface_peak_surface
 `x_surface_near_peak, m_surface_near_peak=Rational_surface_peak_surface(n0)`
