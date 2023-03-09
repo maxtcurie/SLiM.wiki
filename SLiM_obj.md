@@ -22,7 +22,7 @@ std_SLiM_calc(n_min=1,n_max=8,surface_num=2,Run_mode=6,peak_percent=0.2,manual_f
 ## Tool
 ### set_xstar(xstar)
 Setter for `xstar`
-```set_xstar(xstar)```
+`set_xstar(xstar)`
 ### find_pedestal
 `topped,midped=find_pedestal(x,p)`
 
@@ -33,7 +33,11 @@ Setter for `xstar`
 Under development
 
 ### profile_fit
-`ne_mid_ped, ne_ped_width, ne_height,ne_edge,te_mid_ped, te_ped_width, te_height,te_edge=profile_fit(show_plot=False)`
+```
+ne_mid_ped, ne_ped_width, ne_height,ne_edge,\
+ te_mid_ped, te_ped_width, te_height,te_edge\
+     =profile_fit(show_plot=False)
+```
 
 ### q_fit
 `q_fit(q_order=5,show_plot=False)`
@@ -41,7 +45,8 @@ Under development
 
 ### modify_profile
 
-```modify_profile(q_scale=1.,q_shift=0.,\
+```
+modify_profile(q_scale=1.,q_shift=0.,\
                     shat_scale=1.,\
                     ne_scale=1.,te_scale=1.,\
                     ne_shift=0.,te_shift=0.,\
@@ -95,8 +100,10 @@ Under development
 
 ### Plot_q_scale_rational_surfaces_colored
 
-```Plot_q_scale_rational_surfaces_colored(peak_percent,\
-            q_scale,q_shift,q_uncertainty,n_list,unstable_list,color_list)```
+```
+Plot_q_scale_rational_surfaces_colored(peak_percent,\
+            q_scale,q_shift,q_uncertainty,n_list,unstable_list,color_list)
+```
 
 ### Plot_q_scale_rational_surfaces_colored_obj
 ```
@@ -147,13 +154,4 @@ Plot_ome_q_stability_boundary(peak_percent)
 ### Plot_highlight_top_percent_ome
 ```
 Plot_highlight_top_percent_ome(self,peak_percent,n_min,n_max,f_min,f_max)
-```
-
-
-
-
-
-### 
-```
-
 ```
