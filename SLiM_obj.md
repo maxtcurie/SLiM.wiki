@@ -161,17 +161,29 @@ Get the rational surfaces list locations `x_list`, and poloidal mode number `m_l
 ### Rational_surface_peak_surface
 `x_surface_near_peak, m_surface_near_peak=Rational_surface_peak_surface(n0)`
 
+Get the rational surfaces location `x_surface_near_peak`, and poloidal mode number `m_surface_near_peak` that is closest to $\omega_{*e}$ peak for the given toroidal mode number `n0`.
+
 ### Rational_surface_top_surfaces
 `x_surface_near_peak_list, m_surface_near_peak_list=Rational_surface_top_surfaces(n0,top=1)`
+
+Get the `top` number of rational surfaces locations `x_surface_near_peak_list`, and poloidal mode number `m_surface_near_peak_list` that is closest to $\omega_{*e}$ peak for the given toroidal mode number `n0`. 
 
 ### parameter_for_dispersion
 `nu,zeff,eta,shat,beta,ky,mu,xstar=parameter_for_dispersion(x0,n)`
 
+Calculate the parameter for SLiM dispersion calculations given the location and toroidal mode number
 
 ### Dispersion
 `w0=Dispersion(nu,zeff,eta,shat,beta,ky,ModIndex,mu,xstar,manual=False)`
 
+Calculate the growth rate the frequency of MTM using the dispersion relation 
 
+`w0` is normalized to $\omega_{*n}$
+
+```
+gamma=np.imag(w0)  #np is numpy library
+omega=np.real(w0)
+```
 
 ## Plotting tools
 
@@ -185,6 +197,8 @@ Get the rational surfaces list locations `x_list`, and poloidal mode number `m_l
 Plot_q_scale_rational_surfaces_colored(peak_percent,\
             q_scale,q_shift,q_uncertainty,n_list,unstable_list,color_list)
 ```
+
+This plot the 
 
 ### Plot_q_scale_rational_surfaces_colored_obj
 ```
