@@ -93,10 +93,13 @@ modify_profile(q_scale=1.,q_shift=0.,\
 ### Dispersion
 `w0=Dispersion(nu,zeff,eta,shat,beta,ky,ModIndex,mu,xstar,manual=False)`
 
+
+
+##Plotting tools
+
+
 ### plot_parameter
 `plot_parameter()`
-
-##Plotting
 
 ### Plot_q_scale_rational_surfaces_colored
 
