@@ -236,27 +236,26 @@ Plot_q_scale_rational_surfaces_colored_obj(peak_percent,\
 
 ### Plot_q_scale_rational_surfaces_red_and_green
 ```
-Plot_q_scale_rational_surfaces_red_and_green(self,peak_percent,\
+Plot_q_scale_rational_surfaces_red_and_green(peak_percent,\
             q_scale,q_shift,q_uncertainty,n_list,unstable_list)
 ```
 
+![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_q_scale_rational_surfaces_red_and_green.png)
 
 ### Plot_ome_q_surface_demo
 ```
 Plot_ome_q_surface_demo(self,peak_percent,n_min,n_max,f_min,f_max,with_doppler=False)
 ```
 
-
-### Plot_ome_q_surface_demo
-```
-Plot_ome_q_surface_demo(self,peak_percent,n_min,n_max,f_min,f_max,with_doppler=False)
-```
+![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_demo.png)
 
 
 ### Plot_ome_q_surface_demo_no_box
 ```
 Plot_ome_q_surface_demo_no_box(self,n_min,n_max,n_unstable,with_doppler=False)
 ```
+
+![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_demo_no_box.png)
 
 
 ### Plot_ome_q_surface_frequency_list
@@ -266,14 +265,19 @@ Plot_ome_q_surface_frequency_list(self,peak_percent,n_min,n_max,\
                 image_name='./plot.jpg')
 ```
 
+![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_frequency_list.png)
 
 ### Plot_ome_q_stability_boundary
 ```
 Plot_ome_q_stability_boundary(peak_percent)
 ```
 
+![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_stability_boundary.png)
+
 
 ### Plot_highlight_top_percent_ome
 ```
 Plot_highlight_top_percent_ome(self,peak_percent,n_min,n_max,f_min,f_max)
 ```
+
+![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_highlight_top_percent_ome.png)
