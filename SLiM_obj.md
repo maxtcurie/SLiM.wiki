@@ -244,7 +244,11 @@ Plot_q_scale_rational_surfaces_red_and_green(peak_percent,\
 
 ### Plot_ome_q_surface_demo
 ```
-Plot_ome_q_surface_demo(self,peak_percent,n_min,n_max,f_min,f_max,with_doppler=False)
+Plot_ome_q_surface_demo(
+    peak_percent,\
+    n_min,n_max,\
+    f_min,f_max,\
+    with_doppler=False)
 ```
 
 ![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_demo.png)
@@ -252,7 +256,10 @@ Plot_ome_q_surface_demo(self,peak_percent,n_min,n_max,f_min,f_max,with_doppler=F
 
 ### Plot_ome_q_surface_demo_no_box
 ```
-Plot_ome_q_surface_demo_no_box(self,n_min,n_max,n_unstable,with_doppler=False)
+Plot_ome_q_surface_demo_no_box(\
+    n_min,n_max,\
+    n_unstable,\
+    with_doppler=False)
 ```
 
 ![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_demo_no_box.png)
@@ -260,7 +267,8 @@ Plot_ome_q_surface_demo_no_box(self,n_min,n_max,n_unstable,with_doppler=False)
 
 ### Plot_ome_q_surface_frequency_list
 ```
-Plot_ome_q_surface_frequency_list(self,peak_percent,n_min,n_max,\
+Plot_ome_q_surface_frequency_list(\
+                peak_percent,n_min,n_max,\
                 Frequency_list,Frequency_error=0.2,save_imag=False,\
                 image_name='./plot.jpg')
 ```
@@ -277,7 +285,8 @@ Plot_ome_q_stability_boundary(peak_percent)
 
 ### Plot_highlight_top_percent_ome
 ```
-Plot_highlight_top_percent_ome(self,peak_percent,n_min,n_max,f_min,f_max)
+Plot_highlight_top_percent_ome( 
+    peak_percent,n_min,n_max,f_min,f_max)
 ```
 
 ![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_highlight_top_percent_ome.png)
