@@ -226,6 +226,8 @@ a.Plot_q_scale_rational_surfaces_colored(peak_percent=0.06,\
 ```
 ![Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary. ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_q_scale_rational_surfaces_colored.png)
 
+Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary.
+
 ### Plot_q_scale_rational_surfaces_colored_obj
 under development
 ```
@@ -241,6 +243,8 @@ Plot_q_scale_rational_surfaces_red_and_green(peak_percent,\
 ```
 
 ![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_q_scale_rational_surfaces_red_and_green.png)
+
+Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (red/unstable), 4 (green/stable), and 5 (red/unstable). The width between the orange vertical lines is constrained by the radial stability boundary. The blue highlighted area is the band with $q\pm q_{uncertainty}$
 
 ### Plot_ome_q_surface_demo
 ```
@@ -282,6 +286,8 @@ Plot_ome_q_stability_boundary(peak_percent)
 
 ![The $\omega_{*e}$ in the plasma frame (blue) and the lab frame (green),
 safety factor (red). The radial range where MTM is likely to be unstable (orange).](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_stability_boundary.png)
+The figure shows the $\omega_{*e}$ in the plasma frame (blue) and the lab frame (green),
+safety factor (red). The radial range where MTM is likely to be unstable (orange).
 
 
 ### Plot_highlight_top_percent_ome
