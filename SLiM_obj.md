@@ -201,12 +201,6 @@ Plot_q_scale_rational_surfaces_colored(peak_percent,\
 This plot the 
 Example:
 ```
-import matplotlib.pyplot as plt
-import numpy as np
-import pandas as pd
-import sys as sys
-
-#import SLiM_phys
 from SLiM_phys.SLiM_obj import mode_finder
 
 #**********************************************
@@ -230,9 +224,10 @@ a.Plot_q_scale_rational_surfaces_colored(peak_percent=0.06,\
             q_scale=0.98,q_shift=0.0,q_uncertainty=0.1,\
             n_list=[3,4,5],unstable_list=[3,5],color_list=['orange','green','red'])
 ```
-![Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary. ](https://ibb.co/WfWYJNr)
+![Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary. ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_q_scale_rational_surfaces_colored.png)
 
 ### Plot_q_scale_rational_surfaces_colored_obj
+under development
 ```
 Plot_q_scale_rational_surfaces_colored_obj(peak_percent,\
             q_scale,q_shift,q_uncertainty,n_list,unstable_list,color_list)
