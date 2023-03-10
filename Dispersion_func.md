@@ -6,7 +6,9 @@
 `nu,zeff,eta,shat,beta,ky,mu,xstar` are the parameters for the dispersion calculations 
 
 ## Detailed definition of the parameters
+`nu,zeff,eta,shat,beta,ky,mu,xstar`
 
+## Run_mode
 `Run_mode` range from 1 to 6
 
 * `mode1`: fast mode, take the rational surfaces and calculate the $\omega_{*e}$ at the given location, and calculate the parameter for dispersion calculations, but not conducting the dispersion calculations
