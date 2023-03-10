@@ -187,6 +187,7 @@ omega=np.real(w0)
 
 ## Plotting tools
 
+The plotting script is mostly the script I used for the [Curie (2022)](https://doi.org/10.1063/5.0084842) Physics of Plasma publication 
 
 ### plot_parameter
 `plot_parameter()`
