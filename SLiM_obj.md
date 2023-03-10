@@ -307,4 +307,4 @@ Plot_highlight_top_percent_ome(
 ![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_highlight_top_percent_ome.png)
 
 The above figure shows the profile of $\omega_{*e}$ along with a shaded region denoting the top 8% of the $\omega_{*e}$.
-Rational surfaces in this shaded region can potentially host unstable MTM for $\mu/x_{*}\leq 0.3$
+Rational surfaces in this shaded region can potentially host unstable MTM for $\mu/xstar\leq 0.3$
