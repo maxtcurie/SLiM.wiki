@@ -280,7 +280,8 @@ Plot_ome_q_surface_frequency_list(\
 Plot_ome_q_stability_boundary(peak_percent)
 ```
 
-![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_stability_boundary.png)
+![The $\omega_{*e}$ in the plasma frame (blue) and the lab frame (green),
+safety factor (red). The radial range where MTM is likely to be unstable (orange).](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_stability_boundary.png)
 
 
 ### Plot_highlight_top_percent_ome
