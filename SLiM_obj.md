@@ -69,6 +69,35 @@ Time take:
 * `mode5`: slow slow mode(global), 5min
 * `mode6`: NN mode (global) neural network, 0.05s
 
+## data stored
+
+The following data is stored in the object for the convenience of the user. 
+
+```
+self.r_sigma
+self.R_ref
+self.cs_to_kHz
+self.omn
+self.omn_nominal
+self.cs
+self.rho_s
+self.Lref
+self.x
+self.shat
+self.shat_nominal
+self.eta
+self.ky
+self.ky_nominal=
+self.nu
+self.zeff
+self.beta
+self.q
+self.q_nominal
+self.ome
+self.ome_nominal
+self.Doppler
+```
+
 ## Tool
 ### set_xstar(xstar)
 Setter for `xstar`
