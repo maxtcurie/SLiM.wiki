@@ -254,7 +254,7 @@ a.Plot_q_scale_rational_surfaces_colored(peak_percent=0.06,\
             q_scale=0.98,q_shift=0.0,q_uncertainty=0.1,\
             n_list=[3,4,5],unstable_list=[3,5],color_list=['orange','green','red'])
 ```
-![Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary. ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_q_scale_rational_surfaces_colored.png)
+![Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary. ](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_q_scale_rational_surfaces_colored.png)
 
 Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (orange), 4 (green), and 5 (red). The width between the orange vertical lines is constrained by the radial stability boundary.
 
@@ -272,7 +272,7 @@ Plot_q_scale_rational_surfaces_red_and_green(peak_percent,\
             q_scale,q_shift,q_uncertainty,n_list,unstable_list)
 ```
 
-![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_q_scale_rational_surfaces_red_and_green.png)
+![ ](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_q_scale_rational_surfaces_red_and_green.png)
 
 Plots show the nominal safety factor profile (blue). The orange curve is the safety factor profile downshifted by 2% The horizontal lines are the rational surfaces with toroidal mode numbers 3 (red/unstable), 4 (green/stable), and 5 (red/unstable). The width between the orange vertical lines is constrained by the radial stability boundary. The blue highlighted area is the band with $q\pm q_{uncertainty}$
 
@@ -285,7 +285,7 @@ Plot_ome_q_surface_demo(
     with_doppler=False)
 ```
 
-![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_demo.png)
+![ ](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_ome_q_surface_demo.png)
 
 The above plot shows unstable MTM predicted by the SLiM model using rational surface alignment: blue highlighted region is the unstable area with location and frequency constrain discussed in Sec. III [Curie (2022)](https://www.researchgate.net/profile/Max-Curie/publication/359905905_A_survey_of_pedestal_magnetic_fluctuations_using_gyrokinetics_and_a_global_reduced_model_for_microtearing_stability/links/62561840cf60536e23593dc8/A-survey-of-pedestal-magnetic-fluctuations-using-gyrokinetics-and-a-global-reduced-model-for-microtearing-stability.pdf). Orange vertical lines are the rational surfaces. The blue
 dots are the intersection of between the rational surfaces with the $\omega_{*e}$ curves. The
@@ -300,7 +300,7 @@ Plot_ome_q_surface_demo_no_box(\
     with_doppler=False)
 ```
 
-![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_demo_no_box.png)
+![ ](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_ome_q_surface_demo_no_box.png)
 
 The above plot show similar to `Plot_ome_q_surface_demo`, but without the highlighted box
 
@@ -312,7 +312,7 @@ Plot_ome_q_surface_frequency_list(\
                 image_name='./plot.jpg')
 ```
 
-![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_surface_frequency_list.png)
+![ ](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_ome_q_surface_frequency_list.png)
 
 The above plot show similar to `Plot_ome_q_surface_demo`, but highlighted boxes are frequency bands defined in the `Frequency_list,Frequency_error`
 
@@ -322,7 +322,7 @@ Plot_ome_q_stability_boundary(peak_percent)
 ```
 
 ![The $\omega_{*e}$ in the plasma frame (blue) and the lab frame (green),
-safety factor (red). The radial range where MTM is likely to be unstable (orange).](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_ome_q_stability_boundary.png)
+safety factor (red). The radial range where MTM is likely to be unstable (orange).](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_ome_q_stability_boundary.png)
 
 The figure shows the $\omega_{*e}$ in the plasma frame (blue) and the lab frame (green),
 safety factor (red). The radial range where MTM is likely to be unstable (orange).
@@ -334,7 +334,7 @@ Plot_highlight_top_percent_ome(
     peak_percent,n_min,n_max,f_min,f_max)
 ```
 
-![ ](https://github.com/maxtcurie/SLiM/blob/main/0SLiM_templet/Output/Plot_highlight_top_percent_ome.png)
+![ ](https://github.com/maxtcurie/SLiM/blob/main/Templet/Output/Plot_highlight_top_percent_ome.png)
 
 The above figure shows the profile of $\omega_{*e}$ along with a shaded region denoting the top 8% of the $\omega_{*e}$.
 Rational surfaces in this shaded region can potentially host unstable MTM
