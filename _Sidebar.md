@@ -1,6 +1,6 @@
 # [Home](https://github.com/maxtcurie/SLiM/wiki)
 # [GUI (graphical user interface)](https://github.com/maxtcurie/SLiM/wiki/GUI-(graphical-user-interface))
-## [Dispersion](https://github.com/maxtcurie/SLiM/wiki/Dispersion_func#dispersion)
+## [Dispersion](https://github.com/maxtcurie/SLiM/wiki/Dispersion_func)
 # [Templets](https://github.com/maxtcurie/SLiM/wiki/Templets)
 # [SLiM_obj](https://github.com/maxtcurie/SLiM/wiki/SLiM_obj)
 ## [Citation](https://github.com/maxtcurie/SLiM/wiki#citation)
