@@ -55,18 +55,32 @@ slow mode (global), Dispersion calculation with 1 guess **with** $\omega_{*e}$ g
 ##### Local Dispersion Calculation
 slow mode (local), Dispersion calculation with 1 guess **with** $\omega_{*e}$ global considerations
 
+#### max number of rational surfaces for each n
+The number of closest rational surfaces for each toroidal mode number. 
+
 ### Other settings
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_other_settings.png" width="500">
 
 ##### Omega* top percentage
-Set the 
+Set the top percent of the electron diamagnetic frequency $\omega_{*e}$ which specify the radial range near the top of $\omega_{*e}$
 
 ##### rho_tor Range
+Set the $\rho_{tor}$ range of interest so that the script can determine the mid-pedesal and the spread ($x_*$) of the $\omega_{*e}$ 
+
 ##### Frequency Range
+The frequency range of interest, the frequency will constrain the mode number. 
+
 ##### q
+q can be modified with to be $q=q_{scale}*q_0+q_{shift}$, where $q_0$ is the nominal q profile. 
+
 ##### Zeff
+`Zeff` can be set manually, or set to `-1` to be determined automatically 
+
 ##### Impurity_charge
+The charge of the impurity for the calculation of the `Zeff`. the default is Carbon (Impurity_charge=6)
+
 ##### m_i/m_p
+The normalized ion mass (normalized by proton mass), default is Deuterium (m_i/m_p=2)
 
 # Video Tutorial:
 #### mode finder GUI: https://youtu.be/R_-ldYNvmhU
