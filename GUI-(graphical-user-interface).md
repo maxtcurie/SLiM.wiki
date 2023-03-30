@@ -102,11 +102,16 @@ If you are satisfied with the fit, click the `Accept the fit` to enable the butt
 
 The setting is very similar to the mode_finder GUI, for more info, please check on [mode-finder-gui](https://github.com/maxtcurie/SLiM/wiki/GUI-(graphical-user-interface)#mode-finder-gui)
 
-One the settings are enter, press `Run`, the following window will pop up
+Once the settings are entered, press `Run`, and the following window will pop up
 
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mod_q_inter.png" width="500">
 
-This is similar the Gaussian Fit window, for detail, please check 
+This is similar the Gaussian Fit window, for detail, please check [Gaussian Fit](https://github.com/maxtcurie/SLiM/wiki/GUI-(graphical-user-interface)#gaussian-fit)
+
+q can be modified with to be $q=q_{scale}*q_0+q_{shift}$, where $q_0$ is the nominal q profile. 
+
+
+Detailed reasons for such an exercise can be found in the article [Curie (2022)](https://doi.org/10.1063/5.0084842). Here is a brief explanation: The horizontal lines that the safety factor (q) curve goes through will be considered unstable, and the width of the horizontal lines is determined by the radial with of the top percent of the $\omega_{*e}$. Changed q profile by going through or avoiding set mode numbers will make the mode unstable/stable. 
 
 # Video Tutorial:
 #### mode finder GUI: https://youtu.be/R_-ldYNvmhU
