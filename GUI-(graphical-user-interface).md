@@ -6,18 +6,20 @@ GUI in this package is based on the Tkinter.
 ## mode finder GUI
 The following is the main GUI 
 
-<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main.png" width="600">
+<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main.png" width="500">
 
 
 From the top to the bottom, the boxes are the following
 ### profile file
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_pfile.png" width="600">
+
 #### "Choose type" choose the type of profile by clicking on the showdown menu 
 #### "Browse for Profile file path" browse the path for the profile file path in the local director
 
 Similarly
 ### geometry file
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_gfile.png" width="600">
+
 #### "Choose type" 
 choose the type of geometry profile by clicking on the showdown menu
  
@@ -36,10 +38,12 @@ Here are some examples:
 ### Output path
 #### "Browse for csv file output path" 
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_output.png" width="600">
+
 Choose the path where the csv file generated from the calculation will be stored for further analysis. 
 
 ### Running mode selection 
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_run_mode.png" width="600">
+
 #### mode 
 ##### Rational surface alignment (fast) 
 
