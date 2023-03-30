@@ -82,13 +82,31 @@ The charge of the impurity for the calculation of the `Zeff`. the default is Car
 ##### m_i/m_p
 The normalized ion mass (normalized by proton mass), default is Deuterium (m_i/m_p=2)
 
+### Gaussian Fit
+For the global running mode, a window of will pop up to get the spread ($x_*$) of the $\omega_{*e}$. 
+<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_gaussian_fit.png" width="500">
+
+If you are not satisfied with the fit, click the `Enter manually`. Then the window change to the following
+<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_gaussian_fit_manual_fit.png
+" width="500">
+
+The box `current fitting parameter` is the parameter for the fitting shown in the plot 
+
+The box `manual input` is the location where the user can put in the new fit, and click on the plot the manual fit to update the plot
+
+If you are satisfied with the fit, click the `Accept the fit` to enable the button `Save and Continue` and click that button to proceed. 
+
+
 ## Plot_q_modification GUI
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mod_q_main.png" width="500">
 
 The setting is very similar to the mode_finder GUI, for more info, please check on [mode-finder-gui](https://github.com/maxtcurie/SLiM/wiki/GUI-(graphical-user-interface)#mode-finder-gui)
 
+One the settings are enter, press `Run`, the following window will pop up
 
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mod_q_inter.png" width="500">
+
+This is similar the Gaussian Fit window, for detail, please check 
 
 # Video Tutorial:
 #### mode finder GUI: https://youtu.be/R_-ldYNvmhU
