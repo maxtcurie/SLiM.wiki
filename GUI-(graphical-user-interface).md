@@ -87,8 +87,7 @@ For the global running mode, a window of will pop up to get the spread ($x_*$) o
 <img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_gaussian_fit.png" width="500">
 
 If you are not satisfied with the fit, click the `Enter manually`. Then the window change to the following
-<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_gaussian_fit_manual_fit.png
-" width="500">
+<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder_main_gaussian_fit_manual_fit.png" width="500">
 
 The box `current fitting parameter` is the parameter for the fitting shown in the plot 
 
