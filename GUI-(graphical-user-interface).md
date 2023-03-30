@@ -82,6 +82,14 @@ The charge of the impurity for the calculation of the `Zeff`. the default is Car
 ##### m_i/m_p
 The normalized ion mass (normalized by proton mass), default is Deuterium (m_i/m_p=2)
 
+## Plot_q_modification GUI
+<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mod_q_main.png" width="500">
+
+The setting is very similar to the mode_finder GUI, for more info, please check on [mode-finder-gui](https://github.com/maxtcurie/SLiM/wiki/GUI-(graphical-user-interface)#mode-finder-gui)
+
+
+<img src="https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mod_q_inter.png" width="500">
+
 # Video Tutorial:
 #### mode finder GUI: https://youtu.be/R_-ldYNvmhU
 [![Tutorial on GUI for mode finder](https://github.com/maxtcurie/SLiM/blob/main/Documentation/Wikipage/GUI_mode_finder.png)](https://youtu.be/R_-ldYNvmhU)
